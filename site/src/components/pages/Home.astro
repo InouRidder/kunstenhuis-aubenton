@@ -9,7 +9,11 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 const base = import.meta.env.BASE_URL;
 const img = (n: string) => `${base}images/${n}.jpg`;
-const upcoming = agendaItems.slice(0, 3);
+// The next three items that have not ended yet (as of the last build of the site);
+// if nothing is planned any more, fall back to the three most recent ones.
+const today = new Date().toISOString().slice(0, 10);
+const future = agendaItems.filter((it) => it.end >= today);
+const upcoming = future.length ? future.slice(0, 3) : agendaItems.slice(-3);
 ---
 <Base locale={locale} current="home" title={t.nav.home} description={t.home.heroIntro}>
   <!-- HERO -->

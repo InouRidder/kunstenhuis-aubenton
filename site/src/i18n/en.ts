@@ -15,6 +15,7 @@ export const en: Dict = {
     history: 'History',
     agenda: 'Agenda',
     house: 'The house',
+    school: 'School for Peace and Ancient Knowledge',
     possibilities: 'Bookings',
     guestbook: 'Guestbook',
     partners: 'Links & Partners',
@@ -94,10 +95,12 @@ export const en: Dict = {
     lead: 'Programme for {year}',
     note: 'Would you like to use the house yourself for a project, rehearsal, workshop or exhibition? Do get in touch — much more is possible than what is on the calendar.',
     residency: 'Residency',
+    concert: 'Concert',
     items: {
       lyceum: 'Theatre class — residency & presentation',
       hades: 'Rehearsal weekend & presentation',
       expo: 'Photography exhibition',
+      indieNight: 'Live performance by Berang & Hecla',
     },
     empty: 'More dates coming soon.',
   },
@@ -130,6 +133,41 @@ export const en: Dict = {
       'Aubenton is a place where nature, history and village life come together. A place you do not just visit, but experience.',
     ],
     omgevingNote: 'Hover over a photo for the caption',
+  },
+
+  school: {
+    title: 'School for Peace and Ancient Knowledge',
+    headline: 'Kunstenhuis Aubenton is home to the School for Peace and Ancient Knowledge',
+    introLead: 'The School for Peace and Ancient Knowledge is an initiative and intention for:',
+    intro: [
+      'bringing back knowledge and wisdom of the “old peoples” (see below) for peace and unity.',
+      'connecting people and groups around the theme of peace, ancient and basic knowledge, cosmology, learning differently, and consciousness.',
+      'imagining and setting to music the intense longing for peace that lives broadly.',
+    ],
+    backgroundLink: 'Background',
+    background: [
+      'The human and worldview of the so-called “old peoples,” such as the Celts, the Maya, and their Indian contemporaries was (very) different from the current Western one. Cosmological interconnectedness and unity (the “One”) and the unity among people and between people and the cosmos was central; learning was focused on (the basics of) one’s own environment: broad knowledge of plants and trees, knowledge of how to build individually and collectively, and how to live together. There was no dependence on systems to provide for oneself, for example clean water and medicines; nor on a tax system that can finance an arms race.',
+      'Precisely the awareness of being a “part of” a greater whole, of unity, wholeness, and brotherhood is the basis of life and learning here.',
+      'Knowledge of cosmological phenomena was anchored in observations, orally transmitted, and experienced together: Festivals were dedicated to cosmological and natural events such as full moon, solar eclipses, harvest festivals.',
+      'The “mind” in these traditions is the “servant” of the “master”: the heart.',
+      'In indigenous peoples around the world, this basis of life from wholeness and unity is still visible.',
+      'In education as we know it in “the West,” obedience, grades, and repetition have become goals in themselves. The content is no longer determined by one’s own small community.',
+      'The School for Peace wants to offer a place to reflect on this system; to think about how joy of life, interest, intuition, and inner wisdom can be central again; how teachers and other “elders” of one’s own community can gain more control over the content and form of learning.',
+    ],
+    meetingLead: 'The School for Peace and Ancient Knowledge wants to be a meeting place for:',
+    meeting: [
+      'Knowledge carriers of the ancient wisdom traditions and cosmology;',
+      'People from all backgrounds including veterans who dedicate themselves to peace and consciousness;',
+      'People from education who want to come together and draw inspiration to shape education more independently;',
+      'People who want to share knowledge or come together regarding topics that fit small-scale and peaceful living (such as small-scale water management and food management);',
+      'People who want to organize festivals around natural events, such as full moon, solar eclipse, and harvest festivals / people who want to hold inspiring gatherings at the Kunstenhuis Aubenton in Northern France;',
+      'People and musicians who want to connect open-mindedly around the theme of (inspiration for) Peace. Young people are especially welcome.',
+    ],
+    contactTitle: 'Contact',
+    contactPerson: 'Contact person School for Peace and Ancient Knowledge',
+    donationsTitle: 'Donations School for Peace',
+    donationsName: 'In the name of',
+    donationsRef: 'attn: School for Peace',
   },
 
   possibilities: {
@@ -177,9 +215,12 @@ export const en: Dict = {
     lead: 'Experiences from the groups and makers who were our guests at Kunstenhuis Aubenton.',
     empty: 'The first stories will appear here soon.',
     cta: 'Were you our guest? We would love to hear your story.',
+    translated: 'Translated from Dutch',
     entries: {
-      lyceum2025: 'A week never to forget — working, playing and living together under one roof.',
-      hades2025: 'The calm and the space of the house took our piece to a higher level.',
+      hades2026:
+        'Dear Floor, Hendrik and Willem,\n\nWhat a fantastic weekend we had in Aubenton. How wonderful that you are breathing new life into the place that is so special to us! The whole weekend felt like a warm bath.\nThe run-through with an audience was wonderfully exciting. It is lovely to see how enthusiastic you are and how much heart you have for art.\nHope to see you again!',
+      lyceum2026:
+        'How warmly you welcomed us, and how well you looked after us. With your hospitality and attention we can give our pupils a wonderful artistic experience. We are very happy that you are continuing the tradition! It was a joy that so many people came to watch our performance.\nHoping to see you next year, the supervisors of the theatre class of Het Amsterdams Lyceum.',
     },
   },
 

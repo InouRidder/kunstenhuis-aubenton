@@ -15,6 +15,7 @@ export const fr: Dict = {
     history: 'Histoire',
     agenda: 'Agenda',
     house: 'La maison',
+    school: 'École pour la Paix et le Savoir Ancien',
     possibilities: 'Réservations',
     guestbook: 'Livre d’or',
     partners: 'Liens & Partenaires',
@@ -94,10 +95,12 @@ export const fr: Dict = {
     lead: 'Programme {year}',
     note: 'Vous souhaitez utiliser la maison pour un projet, une répétition, un atelier ou une exposition ? N’hésitez pas à nous contacter — bien plus est possible que ce qui figure au calendrier.',
     residency: 'Résidence',
+    concert: 'Concert',
     items: {
       lyceum: 'Classe théâtre — résidence & présentation',
       hades: 'Week-end de répétition & présentation',
       expo: 'Exposition de photographie',
+      indieNight: 'Concert live de Berang & Hecla',
     },
     empty: 'D’autres dates bientôt.',
   },
@@ -130,6 +133,41 @@ export const fr: Dict = {
       'Aubenton est un lieu où la nature, l’histoire et la vie de village se rejoignent. Un lieu que l’on ne visite pas seulement, mais que l’on vit.',
     ],
     omgevingNote: 'Survolez une photo pour la légende',
+  },
+
+  school: {
+    title: 'École pour la Paix et le Savoir Ancien',
+    headline: 'Le Kunstenhuis Aubenton abrite l’École pour la Paix et le Savoir Ancien',
+    introLead: 'L’École pour la Paix et le Savoir Ancien est une initiative et une intention pour :',
+    intro: [
+      'ramener les connaissances et la sagesse des « anciens peuples » (voir ci-dessous) pour la paix et l’unité.',
+      'connecter les personnes et les groupes autour du thème de la paix, du savoir ancien et fondamental, de la cosmologie, de l’apprentissage différent et de la conscience.',
+      'imaginer et mettre en musique l’intense désir de paix qui vit largement.',
+    ],
+    backgroundLink: 'Contexte',
+    background: [
+      'La vision de l’homme et du monde des soi-disant « anciens peuples », tels que les Celtes, les Mayas et leurs contemporains indiens, était (très) différente de l’actuelle vision occidentale. L’unité et la cohésion cosmologique (l’« Un ») et l’unité entre les êtres humains ainsi qu’entre les humains et le cosmos étaient au centre ; l’apprentissage était axé sur (les bases de) son propre environnement : une connaissance approfondie des plantes et des arbres, la connaissance de comment construire seul et ensemble, et comment vivre ensemble. Il n’y avait pas de dépendance aux systèmes pour pourvoir à ses propres besoins, par exemple pour l’eau potable et les médicaments ; ni à un système fiscal qui peut financer une course aux armements.',
+      'C’est précisément la conscience d’être une « partie de » un ensemble plus grand, de l’unité, de la totalité et de la fraternité qui est ici la base de la vie et de l’apprentissage.',
+      'La connaissance des phénomènes cosmologiques était ancrée dans les observations, transmise oralement et vécue ensemble : les fêtes étaient dédiées aux événements cosmologiques et naturels tels que la pleine lune, les éclipses solaires, les fêtes des récoltes.',
+      'L’« intellect » dans ces traditions est le « serviteur » du « maître » : le cœur.',
+      'Chez les peuples autochtones du monde entier, cette base de vie issue de la totalité et de l’unité est encore visible.',
+      'Dans l’éducation telle que nous la connaissons « en Occident », l’obéissance, les notes et la répétition sont devenues des fins en soi. Le contenu n’est plus déterminé par sa propre petite communauté.',
+      'L’École pour la Paix veut offrir un lieu pour réfléchir sur ce système ; pour réfléchir à comment la joie de vivre, l’intérêt, l’intuition et la sagesse intérieure peuvent redevenir centraux ; comment les enseignants et autres « aînés » de leur propre communauté peuvent avoir plus de contrôle sur le contenu et la forme de l’apprentissage.',
+    ],
+    meetingLead: 'L’École pour la Paix et le Savoir Ancien veut être un lieu de rencontre pour :',
+    meeting: [
+      'Les porteurs de connaissances des anciennes traditions de sagesse et de cosmologie ;',
+      'Les personnes de tous horizons, y compris les vétérans qui se consacrent à la paix et à la conscience ;',
+      'Les personnes du monde de l’éducation qui veulent se réunir et s’inspirer pour donner plus librement forme à l’enseignement ;',
+      'Les personnes qui veulent partager des connaissances ou se réunir autour de sujets qui conviennent à une vie à petite échelle et pacifique (tels que la gestion de l’eau et de l’alimentation à petite échelle) ;',
+      'Les personnes qui veulent organiser des fêtes autour d’événements naturels, tels que la pleine lune, l’éclipse solaire et les fêtes des récoltes / les personnes qui veulent tenir des rencontres inspirantes au Kunstenhuis Aubenton dans le nord de la France ;',
+      'Les personnes et les musiciens qui veulent se connecter avec un esprit ouvert autour du thème de (l’inspiration pour) la Paix. Les jeunes sont particulièrement les bienvenus.',
+    ],
+    contactTitle: 'Contact',
+    contactPerson: 'Personne de contact de l’École pour la Paix et le Savoir Ancien',
+    donationsTitle: 'Dons École pour la Paix',
+    donationsName: 'Au nom de',
+    donationsRef: 'à l’attention de : École pour la Paix',
   },
 
   possibilities: {
@@ -177,9 +215,12 @@ export const fr: Dict = {
     lead: 'Les expériences des groupes et des créateurs qui ont été nos hôtes au Kunstenhuis Aubenton.',
     empty: 'Les premiers récits paraîtront ici bientôt.',
     cta: 'Vous avez été notre hôte ? Nous serions ravis de lire votre récit.',
+    translated: 'Traduit du néerlandais',
     entries: {
-      lyceum2025: 'Une semaine inoubliable — travailler, jouer et vivre ensemble sous un même toit.',
-      hades2025: 'Le calme et l’espace de la maison ont porté notre pièce à un niveau supérieur.',
+      hades2026:
+        'Chers Floor, Hendrik et Willem,\n\nQuel week-end fantastique nous avons passé à Aubenton. C’est formidable que vous redonniez vie à ce lieu qui nous est si cher ! Tout le week-end, nous nous sommes sentis comme dans un cocon.\nLe filage devant le public était délicieusement palpitant. Quel plaisir de voir votre enthousiasme et votre amour de l’art.\nAu plaisir de vous revoir !',
+      lyceum2026:
+        'Comme vous nous avez bien accueillis, et comme vous avez bien pris soin de nous. Grâce à votre hospitalité et à votre attention, nous pouvons offrir à nos élèves une formidable expérience artistique. Nous sommes très heureux que vous perpétuiez la tradition ! Ce fut une fête de voir autant de public venir assister à notre représentation.\nÀ l’année prochaine, nous l’espérons, les accompagnateurs de la classe théâtre de Het Amsterdams Lyceum.',
     },
   },
 

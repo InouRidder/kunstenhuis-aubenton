@@ -83,6 +83,7 @@ Structured lists live in `site/src/data.ts`:
 | --- | --- |
 | Add/clear an **agenda** event | `agendaItems` in `data.ts` (+ a title under `agenda.items` in each i18n file) |
 | Add a **guestbook** quote | `guestbook` in `data.ts` (+ the quote under `guestbook.entries` in each i18n file) |
+| Change the **School voor Vrede en Oude Kennis** page | the `school` block in each i18n file (its e-mail address and contact person are in `school` in `data.ts`) |
 | Add a **partner / link** | `partners` in `data.ts` |
 | Change **contact details** | `org` in `data.ts` (used everywhere automatically) |
 | Add **photos** to the house gallery | drop a file in `site/public/images/`, add it to `galleryImages` in `data.ts`, and add a caption under `gallery` in each i18n file |

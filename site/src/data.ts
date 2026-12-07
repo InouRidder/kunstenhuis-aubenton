@@ -21,6 +21,7 @@ export const navOrder = [
   'history',
   'agenda',
   'house',
+  'school',
   'possibilities',
   'guestbook',
   'partners',
@@ -37,6 +38,7 @@ export const slugs: Record<NavKey, string> = {
   history: 'historie',
   agenda: 'agenda',
   house: 'het-huis',
+  school: 'school-voor-vrede',
   possibilities: 'boekingen',
   guestbook: 'gastenboek',
   partners: 'links-partners',
@@ -106,18 +108,28 @@ export const coordinators: { area: string; email?: string; name?: string }[] = [
   { area: 'music', name: 'Willem van de Kar' },
 ];
 
-// ── Agenda 2026 ────────────────────────────────────────────────────────────
-export const agendaYear = 2026;
+// ── Agenda ─────────────────────────────────────────────────────────────────
+// Items are grouped per year on the Agenda page (the year comes from `start`),
+// so a new year gets its own heading automatically.
 export const agendaItems: {
   start: string; // ISO
-  end: string; // ISO
+  end: string; // ISO (same as `start` for a single day)
   org: string; // proper name, not translated
   titleKey: string; // key into i18n agenda.items
+  tagKey?: 'residency' | 'concert'; // label on the right; defaults to 'residency'
 }[] = [
   { start: '2026-04-02', end: '2026-04-06', org: 'Het Amsterdams Lyceum', titleKey: 'lyceum' },
   { start: '2026-07-03', end: '2026-07-06', org: 'Toneelgroep Hades', titleKey: 'hades' },
   { start: '2026-07-19', end: '2026-08-09', org: 'Sjoerd Holsbergen', titleKey: 'expo' },
+  { start: '2026-11-07', end: '2026-11-07', org: 'Belgian Indie Night', titleKey: 'indieNight', tagKey: 'concert' },
+
+  { start: '2027-03-26', end: '2027-03-29', org: 'Toneelgroep de Python', titleKey: 'hades' },
+  { start: '2027-04-16', end: '2027-04-19', org: 'Toneelgroep Hades', titleKey: 'hades' },
+  { start: '2027-08-18', end: '2027-08-24', org: 'Het Amsterdams Lyceum', titleKey: 'lyceum' },
 ];
+
+// The years that have agenda items, in order.
+export const agendaYears = [...new Set(agendaItems.map((it) => it.start.slice(0, 4)))].sort();
 
 // ── Board ──────────────────────────────────────────────────────────────────
 export const board: { roleKey: 'chair' | 'treasurer' | 'secretary'; name: string }[] = [
@@ -134,11 +146,17 @@ export const partners: { name: string; url?: string; descKey?: string }[] = [
 
 // ── Guestbook ───────────────────────────────────────────────────────────────
 // Add entries here; the quote text lives in i18n under guestbook.entries[id].
-export const guestbook: { id: string; group: string; dates: string }[] = [
-  // Example entries — replace with real ones as they come in.
-  { id: 'lyceum2025', group: 'Het Amsterdams Lyceum — Theaterklas', dates: '2025' },
-  { id: 'hades2025', group: 'Toneelgroep Hades', dates: '2025' },
+// `date` is the month of the visit (YYYY-MM); it is shown as e.g. "juli 2026".
+export const guestbook: { id: string; group: string; date: string }[] = [
+  { id: 'hades2026', group: 'Toneelgroep Hades', date: '2026-07' },
+  { id: 'lyceum2026', group: 'Het Amsterdams Lyceum', date: '2026-04' },
 ];
+
+// ── School voor Vrede en Oude Kennis ────────────────────────────────────────
+export const school = {
+  email: 'schoolvoorvrede@kunstenhuisaubenton.nl',
+  contactPerson: 'Irene van der Kamp',
+};
 
 // ── Organisation / contact details (language-neutral) ───────────────────────
 export const org = {

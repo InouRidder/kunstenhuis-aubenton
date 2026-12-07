@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
-import { useTranslations, localizedPath } from '../../i18n';
+import { useTranslations, localizedPath, monthYear } from '../../i18n';
 import { guestbook, type Locale } from '../../data';
 
 interface Props { locale: Locale }
@@ -28,7 +28,8 @@ const t = useTranslations(locale);
               <blockquote>{t.guestbook.entries[e.id] ?? ''}</blockquote>
               <figcaption class="by">
                 <div class="g">{e.group}</div>
-                <div class="dt">{e.dates}</div>
+                <div class="dt">{monthYear(locale, e.date)}</div>
+                {t.guestbook.translated && <div class="tr">{t.guestbook.translated}</div>}
               </figcaption>
             </figure>
           ))}

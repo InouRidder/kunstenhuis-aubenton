@@ -13,6 +13,7 @@ export const nl = {
     history: 'Historie',
     agenda: 'Agenda',
     house: 'Het huis',
+    school: 'School voor Vrede en Oude Kennis',
     possibilities: 'Boekingen',
     guestbook: 'Gastenboek',
     partners: 'Links & Partners',
@@ -92,10 +93,12 @@ export const nl = {
     lead: 'Gepland programma {year}',
     note: 'Wil je zelf het huis gebruiken voor een project, repetitie, workshop of expositie? Neem gerust contact op — er is meer mogelijk dan op de kalender staat.',
     residency: 'Residentie',
+    concert: 'Concert',
     items: {
       lyceum: 'Theaterklas — residentie & presentatie',
       hades: 'Repetitieweekend & presentatie',
       expo: 'Foto-expositie',
+      indieNight: 'Live performance by Berang & Hecla',
     },
     empty: 'Binnenkort meer data.',
   },
@@ -128,6 +131,41 @@ export const nl = {
       'Aubenton is een plek waar natuur, geschiedenis en dorpsleven samenkomen. Een plek die je niet alleen bezoekt, maar beleeft.',
     ],
     omgevingNote: 'Beweeg over een foto voor de toelichting',
+  },
+
+  school: {
+    title: 'School voor Vrede en Oude Kennis',
+    headline: 'Kunstenhuis Aubenton huisvest de School voor Vrede en Oude Kennis',
+    introLead: 'De School voor Vrede en Oude Kennis is een initiatief en intentie voor:',
+    intro: [
+      'het terugbrengen van kennis en wijsheid van de “oude volken” (zie onder) voor vrede en eenheid.',
+      'het verbinden van mensen en groepen omtrent het thema vrede, oude en basale kennis, kosmologie, anders leren en bewustzijn.',
+      'het verbeelden en op muziek zetten van de intense wens naar vrede die breed leeft.',
+    ],
+    backgroundLink: 'Achtergrond',
+    background: [
+      'Het mens- en wereldbeeld van de zgn. “oude volken”, zoals de Kelten, de Maya en de Indiase tijdgenoten was (heel) anders dan het huidige Westerse. De kosmologische samenhang en eenheid, (het “Ene”) en de eenheid tussen mensen onderling en tussen mensen en de kosmos stond centraal; leren stond in het teken van (de basis) van de eigen omgeving: brede kennis van planten en bomen, kennis hoe zelf en gezamenlijk te bouwen en hoe samen te leven. Er was geen afhankelijkheid van systemen om zelf voor bijv. schoon water en medicijnen te zorgen; en ook niet van een belastingsysteem dat een wapenwedloop kan financieren.',
+      'Juist het besef van een “onderdeel zijn van” een groter geheel, van eenheid, heelheid en broederschap is hier de basis van leven en leren.',
+      'Kennis van kosmologische fenomenen was verankerd in observaties, mondeling overdragen en samen beleven: Feesten stonden in het teken van kosmologische en natuurlijke gebeurtenissen zoals volle maan, zonsverduisteringen, oogstfeesten.',
+      'Het “verstand” is in deze tradities de “dienaar” van de “meester”: het hart.',
+      'Bij inheemse volken over de hele wereld is deze basis van leven vanuit heelheid en eenheid nog zichtbaar.',
+      'In het onderwijs zoals wij dat kennen in “het Westen” zijn gehoorzaamheid, punten en repetitie een doel op zich geworden. De inhoud wordt niet meer door de eigen kleine gemeenschap bepaald.',
+      'De School voor Vrede wil een plek bieden om op dit systeem te reflecteren; om na te denken hoe levensvreugde, interesse, intuïtie en innerlijke wijsheid weer centraal kunnen staan; hoe leraren en andere “elders” van de eigen gemeenschap meer grip kunnen krijgen op inhoud en vorm van leren.',
+    ],
+    meetingLead: 'De School voor Vrede en Oude Kennis wil een verbindingsplek zijn voor:',
+    meeting: [
+      'Kennisdragers van de oude wijsheidstradities en kosmologie;',
+      'Mensen uit allerlei achtergronden inclusief veteranen die zich inzetten voor vrede en bewustzijn;',
+      'Mensen uit het onderwijs die willen samenkomen en inspiratie willen opdoen om het onderwijs meer zelf vorm te geven;',
+      'Mensen die kennis willen delen of samen willen komen omtrent onderwerpen die passen bij kleinschalig en vreedzaam leven (zoals kleinschalig waterbeheer en voedselbeheer);',
+      'Mensen die feesten willen organiseren rondom natuurlijke gebeurtenissen, zoals volle maan, zonsverduistering en oogstfeesten / mensen die inspirerende bijeenkomsten willen houden in het Kunstenhuis Aubenton in Noord-Frankrijk;',
+      'Mensen en muzikanten die open-minded willen verbinden rondom het thema (inspiratie voor) Vrede. Jonge mensen zijn speciaal welkom.',
+    ],
+    contactTitle: 'Contact',
+    contactPerson: 'Contactpersoon School voor Vrede en Oude Kennis',
+    donationsTitle: 'Donaties School voor Vrede',
+    donationsName: 'Ten name van',
+    donationsRef: 'o.v.v. School voor Vrede',
   },
 
   possibilities: {
@@ -175,9 +213,12 @@ export const nl = {
     lead: 'Ervaringen van gezelschappen en makers die in Kunstenhuis Aubenton te gast waren.',
     empty: 'De eerste verhalen verschijnen hier binnenkort.',
     cta: 'Was je hier te gast? We horen graag je verhaal.',
+    translated: '',
     entries: {
-      lyceum2025: 'Een week om nooit te vergeten — werken, spelen en samenleven onder één dak.',
-      hades2025: 'De rust en de ruimte van het huis brachten ons stuk naar een hoger niveau.',
+      hades2026:
+        'Lieve Floor, Hendrik en Willem,\n\nWat een fantastisch weekend hebben wij gehad in Aubenton. Geweldig dat jullie nieuw leven blazen in de plek die voor ons zo bijzonder is! Het hele weekend voelde als een warm bad.\nDe doorloop met publiek was lekker spannend. Fijn om te merken hoe enthousiast jullie zijn en jullie zo’n hart voor kunst hebben.\nGraag tot ziens!',
+      lyceum2026:
+        'Wat hebben jullie ons fijn ontvangen en goed voor ons gezorgd. Met jullie gastvrijheid en aandacht kunnen we onze leerlingen een geweldige artistieke ervaring geven. Wij zijn heel blij dat jullie de traditie voortzetten! Het was een feest dat er zoveel publiek naar onze voorstelling kwam kijken.\nGraag tot volgend jaar, de begeleiders van de theaterklas van Het Amsterdams Lyceum.',
     } as Record<string, string>,
   },
 

@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { useTranslations } from '../../i18n';
+import { org, school, type Locale } from '../../data';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const s = t.school;
+const description = `${s.introLead} ${s.intro.join(' ')}`.slice(0, 155);
+---
+<Base locale={locale} current="school" title={s.title} description={description}>
+  <!-- 1 · headline -->
+  <header class="page-head page-head--long">
+    <div class="wrap">
+      <span class="eyebrow">{s.title}</span>
+      <h1>{s.headline}</h1>
+    </div>
+  </header>
+
+  <!-- 2 · initiative & intention -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="school-intro reveal">
+        <p class="lead">{s.introLead}</p>
+        <ul class="dash-list">
+          {s.intro.map((line) => <li>{line}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · background (opens on click) + contact -->
+  <section class="section section--cream">
+    <div class="wrap">
+      <div class="school-more reveal">
+        <details class="disclosure">
+          <summary><span class="disclosure-label">{s.backgroundLink}</span><Icon name="arrow" size={15} class="arrow" /></summary>
+          <div class="disclosure-body prose">
+            {s.background.map((p) => <p>{p}</p>)}
+            <p>{s.meetingLead}</p>
+            <ul class="dot-list">
+              {s.meeting.map((line) => <li>{line}</li>)}
+            </ul>
+          </div>
+        </details>
+
+        <div class="card school-contact">
+          <h3>{s.contactTitle}</h3>
+          <p>{s.contactPerson}: {school.contactPerson}</p>
+          <p>
+            <a class="coord-mail" href={`mailto:${school.email}`}><Icon name="mail" size={17} />{school.email}</a>
+          </p>
+          <p class="school-donations">
+            {s.donationsTitle}: {org.iban}<br />
+            {s.donationsName} {org.name}, {s.donationsRef}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

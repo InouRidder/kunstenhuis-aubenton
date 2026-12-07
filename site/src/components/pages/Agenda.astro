@@ -2,44 +2,48 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import { useTranslations, localizedPath, shortDate, formatRange } from '../../i18n';
-import { agendaItems, agendaYear, type Locale } from '../../data';
+import { agendaItems, agendaYears, type Locale } from '../../data';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
-const lead = t.agenda.lead.replace('{year}', String(agendaYear));
+const leadFor = (year: string) => t.agenda.lead.replace('{year}', year);
+const description = agendaYears.length ? leadFor(agendaYears[agendaYears.length - 1]) : t.agenda.empty;
 ---
-<Base locale={locale} current="agenda" title={t.agenda.title} description={lead}>
+<Base locale={locale} current="agenda" title={t.agenda.title} description={description}>
   <header class="page-head">
     <div class="wrap">
-      <span class="eyebrow">{agendaYear}</span>
+      <span class="eyebrow">{agendaYears.join(' · ')}</span>
       <h1>{t.agenda.title}</h1>
-      <p class="lead">{lead}</p>
     </div>
   </header>
 
   <section class="section">
     <div class="wrap" style="max-width:840px">
-      {agendaItems.length === 0 ? (
-        <p class="lead center">{t.agenda.empty}</p>
-      ) : (
-        <ul class="agenda-list reveal">
-          {agendaItems.map((it) => {
-            const sd = shortDate(locale, it.start);
-            return (
-              <li class="agenda-item">
-                <div class="agenda-date"><span class="d">{sd.day}</span><span class="m">{sd.month}</span></div>
-                <div class="agenda-body">
-                  <div class="org">{it.org}</div>
-                  <div class="ttl">{t.agenda.items[it.titleKey as keyof typeof t.agenda.items]}</div>
-                  <div class="range">{formatRange(locale, it.start, it.end)}</div>
-                </div>
-                <span class="tag">{t.agenda.residency}</span>
-              </li>
-            );
-          })}
-        </ul>
-      )}
+      {agendaItems.length === 0 && <p class="lead center">{t.agenda.empty}</p>}
+
+      {agendaYears.map((year) => (
+        <div class="agenda-year reveal">
+          <h2>{year}</h2>
+          <p class="lead">{leadFor(year)}</p>
+          <ul class="agenda-list">
+            {agendaItems.filter((it) => it.start.startsWith(year)).map((it) => {
+              const sd = shortDate(locale, it.start);
+              return (
+                <li class="agenda-item">
+                  <div class="agenda-date"><span class="d">{sd.day}</span><span class="m">{sd.month}</span></div>
+                  <div class="agenda-body">
+                    <div class="org">{it.org}</div>
+                    <div class="ttl">{t.agenda.items[it.titleKey as keyof typeof t.agenda.items]}</div>
+                    <div class="range">{formatRange(locale, it.start, it.end)}</div>
+                  </div>
+                  <span class="tag">{t.agenda[it.tagKey ?? 'residency']}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
 
       <div class="card reveal" style="margin-top:3rem;background:var(--cream);border-color:var(--gold)">
         <p class="prose" style="margin-bottom:1.2rem">{t.agenda.note}</p>

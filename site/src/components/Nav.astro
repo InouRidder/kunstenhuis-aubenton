@@ -7,6 +7,19 @@ const { locale, current } = Astro.props;
 const t = useTranslations(locale);
 // Contact is shown as the CTA button; Privacy lives in the footer only.
 const items = navOrder.filter((k) => k !== 'contact' && k !== 'privacy');
+
+// A long label (more than three words, e.g. the School) is shown on two balanced
+// lines in the desktop bar, so the bar keeps fitting on one row.
+const twoLines = (label: string): [string, string] | null => {
+  const words = label.split(' ');
+  if (words.length < 4) return null;
+  let best = 1;
+  for (let i = 1; i < words.length; i++) {
+    const longest = (n: number) => Math.max(words.slice(0, n).join(' ').length, words.slice(n).join(' ').length);
+    if (longest(i) < longest(best)) best = i;
+  }
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')];
+};
 ---
 <nav class="nav" id="nav" aria-label="Hoofdmenu">
   <a class="nav-logo" href={localizedPath(locale, 'home')} aria-label={t.meta.siteName}>
@@ -30,11 +43,18 @@ const items = navOrder.filter((k) => k !== 'contact' && k !== 'privacy');
 
   <div class="nav-menu" id="navMenu">
     <ul class="nav-links">
-      {items.map((k) => (
-        <li>
-          <a href={localizedPath(locale, k)} aria-current={current === k ? 'page' : undefined}>{t.nav[k]}</a>
-        </li>
-      ))}
+      {items.map((k) => {
+        const lines = twoLines(t.nav[k]);
+        return (
+          <li>
+            {lines ? (
+              <a class="nav-two-line" href={localizedPath(locale, k)} aria-current={current === k ? 'page' : undefined}><span>{lines[0]}</span>{' '}<span>{lines[1]}</span></a>
+            ) : (
+              <a href={localizedPath(locale, k)} aria-current={current === k ? 'page' : undefined}>{t.nav[k]}</a>
+            )}
+          </li>
+        );
+      })}
       <li>
         <a class="nav-cta" href={localizedPath(locale, 'contact')} aria-current={current === 'contact' ? 'page' : undefined}>{t.nav.contact}</a>
       </li>
@@ -62,7 +82,7 @@ const items = navOrder.filter((k) => k !== 'contact' && k !== 'privacy');
   menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   // Reset when switching to the desktop layout.
-  window.matchMedia('(min-width: 981px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+  window.matchMedia('(min-width: 1280px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
 
   const onScroll = () => nav?.classList.toggle('scrolled', window.scrollY > 20);
   onScroll();
